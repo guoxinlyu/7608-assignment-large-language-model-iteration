@@ -1,0 +1,48 @@
+{
+  "design": {
+    "schema": "formula-v4-design-1",
+    "aero": {
+      "front_wing": 20,
+      "rear_wing": 22
+    },
+    "ride_height_mm": {
+      "front": 40,
+      "rear": 75
+    },
+    "suspension": {
+      "spring_front_n_per_mm": 180,
+      "spring_rear_n_per_mm": 150,
+      "arb_front": 5,
+      "arb_rear": 5,
+      "damping": "medium",
+      "camber_front_deg": -2.5,
+      "camber_rear_deg": -1.5,
+      "toe_front_deg": 0.05,
+      "toe_rear_deg": 0.2
+    },
+    "mass": {
+      "ballast_kg": 0,
+      "weight_front_pct": 45
+    },
+    "gearbox": {
+      "ratios": [4.1, 2.95, 2.3, 1.9, 1.62, 1.38, 1.18, 1.0],
+      "final_drive": 5.4
+    },
+    "brakes": {
+      "bias_front_pct": 59,
+      "duct": 0.6
+    },
+    "cooling": {
+      "radiator_opening": 0.7
+    },
+    "power_unit": {
+      "fuel_load_kg": 15,
+      "ers_harvest_level": 5
+    },
+    "tyres": {
+      "start_compound": "soft",
+      "pressure_front_psi": 29,
+      "pressure_rear_psi": 28
+    }
+  }
+}
